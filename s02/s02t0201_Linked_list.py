@@ -39,5 +39,5 @@ def main():
         print(node_value)
 
 # Invocando a main
-if _name_ == "_name_":
+if __name__ == "__name__":
     main()
