@@ -1,7 +1,7 @@
 #Creando la clase Nodo
 class Node:
     #Constructor
-    def _init_(self, data=None):
+    def __init__(self, data=None):
         self.data = data
         self.next = None
     def iter(self):
